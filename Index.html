@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SecureLogin Pro - Modern Authentication System">
+    <title>SecureLogin Pro | Sign In</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="auth-layout">
+
+        <section class="brand-panel">
+            <div class="brand-logo">
+                <span>✦</span> SecureLogin
+                <small>PRO</small>
+            </div>
+
+            <div class="brand-content">
+                <span class="eyebrow">YOUR SECURITY MATTERS</span>
+
+                <h1>Welcome to a<br>
+                    <span>safer digital</span><br>
+                    experience.
+                </h1>
+
+                <p>
+                    Manage your account with confidence.
+                    Experience secure access with a simple
+                    and modern authentication platform.
+                </p>
+
+                <div class="brand-stats">
+                    <div>
+                        <h3>Secure</h3>
+                        <p>Account access</p>
+                    </div>
+                    <div>
+                        <h3>Simple</h3>
+                        <p>User experience</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="brand-footer">
+                © 2026 SecureLogin Pro. All rights reserved.
+            </div>
+        </section>
+
+        <section class="form-panel">
+
+            <div class="mobile-logo">
+                ✦ SecureLogin <span>PRO</span>
+            </div>
+
+            <div class="auth-card">
+
+                <div class="welcome-icon">✦</div>
+
+                <span class="form-label">WELCOME BACK</span>
+
+                <h2>Sign in to your account</h2>
+
+                <p class="form-description">
+                    Enter your details to continue.
+                </p>
+
+                <form id="loginForm">
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="name@example.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <div class="label-row">
+                            <label for="password">Password</label>
+                            <a href="#" id="forgotPassword">Forgot password?</a>
+                        </div>
+
+                        <div class="password-field">
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button type="button" id="togglePassword">
+                                Show
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember-option">
+                            <input type="checkbox" id="remember">
+                            <span>Remember me</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="primary-btn">
+                        Sign In <span>→</span>
+                    </button>
+
+                    <p id="message" class="message" role="status"></p>
+
+                </form>
+
+                <div class="divider">
+                    <span>NEW TO SECURELOGIN?</span>
+                </div>
+
+                <p class="signup-link">
+                    Don't have an account?
+                    <a href="signup.html">Create account</a>
+                </p>
+
+            </div>
+
+            <p class="bottom-note">
+                Protected account access · SecureLogin Pro
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

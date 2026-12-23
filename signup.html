@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create your SecureLogin Pro account">
+    <title>SecureLogin Pro | Create Account</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="auth-layout">
+
+        <section class="brand-panel">
+            <div class="brand-logo">
+                <span>✦</span> SecureLogin
+                <small>PRO</small>
+            </div>
+
+            <div class="brand-content">
+                <span class="eyebrow">GET STARTED TODAY</span>
+
+                <h1>Create your<br>
+                    <span>secure account</span><br>
+                    with ease.
+                </h1>
+
+                <p>
+                    Join SecureLogin Pro and experience a
+                    simple and modern account management
+                    interface built for your convenience.
+                </p>
+
+                <div class="brand-stats">
+                    <div>
+                        <h3>Simple</h3>
+                        <p>Quick registration</p>
+                    </div>
+                    <div>
+                        <h3>Modern</h3>
+                        <p>Clean experience</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="brand-footer">
+                © 2026 SecureLogin Pro. All rights reserved.
+            </div>
+        </section>
+
+        <section class="form-panel">
+
+            <div class="mobile-logo">
+                ✦ SecureLogin <span>PRO</span>
+            </div>
+
+            <div class="auth-card">
+
+                <div class="welcome-icon">✦</div>
+
+                <span class="form-label">CREATE ACCOUNT</span>
+
+                <h2>Get started with us</h2>
+
+                <p class="form-description">
+                    Fill in your details to create your account.
+                </p>
+
+                <form id="signupForm">
+
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            minlength="2"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="name@example.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Create Password</label>
+
+                        <div class="password-field">
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="Create a strong password"
+                                autocomplete="new-password"
+                                minlength="8"
+                                required
+                            >
+
+                            <button type="button" id="togglePassword">
+                                Show
+                            </button>
+                        </div>
+
+                        <div class="password-strength">
+                            <div class="strength-track">
+                                <span id="strengthBar"></span>
+                            </div>
+                            <p id="strengthText">Password strength</p>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Re-enter your password"
+                            autocomplete="new-password"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember-option">
+                            <input type="checkbox" id="terms" required>
+                            <span>I agree to the Terms & Conditions</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="primary-btn">
+                        Create Account <span>→</span>
+                    </button>
+
+                    <p id="message" class="message" role="status"></p>
+
+                </form>
+
+                <div class="divider">
+                    <span>ALREADY REGISTERED?</span>
+                </div>
+
+                <p class="signup-link">
+                    Already have an account?
+                    <a href="index.html">Sign in</a>
+                </p>
+
+            </div>
+
+            <p class="bottom-note">
+                SecureLogin Pro · Account Registration
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

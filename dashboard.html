@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SecureLogin Pro User Dashboard">
+    <title>SecureLogin Pro | Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <span>✦</span>
+                SecureLogin
+                <small>PRO</small>
+            </div>
+
+            <div class="sidebar-section">
+                <p class="sidebar-label">MENU</p>
+
+                <a href="#overview" class="nav-link active">
+                    <span>▦</span> Overview
+                </a>
+
+                <a href="#profile" class="nav-link">
+                    <span>♙</span> My Profile
+                </a>
+
+                <a href="#security" class="nav-link">
+                    <span>◈</span> Security
+                </a>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-user">
+                    <div class="avatar" id="sidebarAvatar">U</div>
+                    <div>
+                        <h4 id="sidebarName">User</h4>
+                        <p>Account Member</p>
+                    </div>
+                </div>
+
+                <button id="logoutBtn" class="logout-btn">
+                    <span>↪</span> Logout
+                </button>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <p class="topbar-label">WORKSPACE / OVERVIEW</p>
+                    <h2 id="greetingText">Welcome</h2>
+                </div>
+
+                <div class="topbar-actions">
+                    <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">
+                        ☾
+                    </button>
+
+                    <div class="topbar-avatar" id="topbarAvatar">U</div>
+                </div>
+            </header>
+
+            <section id="overview" class="content-area">
+
+                <!-- Welcome -->
+                <div class="welcome-banner">
+                    <div>
+                        <span class="welcome-label">YOUR PERSONAL SPACE</span>
+                        <h1>Welcome back, <span id="welcomeName">User</span> 👋</h1>
+                        <p>Your account is active. Manage your profile and security settings here.</p>
+                    </div>
+
+                    <div class="welcome-decoration">✦</div>
+                </div>
+
+                <!-- Stats -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon purple">♙</div>
+                        <p>Account Type</p>
+                        <h3>Standard</h3>
+                        <span>Personal account</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon green">✓</div>
+                        <p>Account Status</p>
+                        <h3>Active</h3>
+                        <span>Account registered</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon orange">◈</div>
+                        <p>Security</p>
+                        <h3>Enabled</h3>
+                        <span>Demo authentication</span>
+                    </div>
+
+                </div>
+
+                <!-- Profile -->
+                <section id="profile" class="dashboard-card">
+
+                    <div class="card-heading">
+                        <div>
+                            <h3>Personal Information</h3>
+                            <p>Your registered account details</p>
+                        </div>
+
+                        <span class="card-badge">PROFILE</span>
+                    </div>
+
+                    <div class="profile-details">
+
+                        <div class="profile-avatar" id="profileAvatar">U</div>
+
+                        <div class="profile-info">
+                            <h2 id="profileName">User Name</h2>
+                            <p id="profileEmail">user@example.com</p>
+                            <span class="profile-status">● Active Member</span>
+                        </div>
+
+                    </div>
+
+                    <div class="details-grid">
+                        <div>
+                            <span>FULL NAME</span>
+                            <h4 id="detailName">-</h4>
+                        </div>
+
+                        <div>
+                            <span>EMAIL ADDRESS</span>
+                            <h4 id="detailEmail">-</h4>
+                        </div>
+
+                        <div>
+                            <span>MEMBER SINCE</span>
+                            <h4 id="memberSince">-</h4>
+                        </div>
+
+                        <div>
+                            <span>ACCOUNT STATUS</span>
+                            <h4 class="active-text">Active</h4>
+                        </div>
+                    </div>
+
+                </section>
+
+                <!-- Security -->
+                <section id="security" class="dashboard-card security-card">
+
+                    <div class="card-heading">
+                        <div>
+                            <h3>Account Security</h3>
+                            <p>Information about your account protection</p>
+                        </div>
+                    </div>
+
+                    <div class="security-row">
+                        <div class="security-icon">✓</div>
+                        <div>
+                            <h4>Account Authentication</h4>
+                            <p>Your demo account has been authenticated.</p>
+                        </div>
+                        <span class="security-status">Active</span>
+                    </div>
+
+                    <div class="security-notice">
+                        <strong>Security Notice</strong>
+                        <p>
+                            This is an educational front-end demo.
+                            Production authentication requires secure
+                            backend services and password hashing.
+                        </p>
+                    </div>
+
+                </section>
+
+            </section>
+
+            <footer>
+                © 2026 SecureLogin Pro. All rights reserved.
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
